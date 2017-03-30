@@ -1,6 +1,6 @@
 # Welcome to the Battleship2017 wiki!
 
-### 1. Team and Title Details 
+### [2. Team and Title Details](https://github.com/mrzeals/Battleship2017/wiki/2.-Team-and-Title-Details)
 ### [2. Overview of the gameplay](https://github.com/mrzeals/Battleship2017/wiki/2.-Overview-of-the-gameplay)
 ### [3. Game Screen and flow](https://github.com/mrzeals/Battleship2017/wiki/3.-Game-Screen-and-flow)
 ### 4. User Interface
